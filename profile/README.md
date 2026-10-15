@@ -8,8 +8,8 @@
   Ethical Blockchain Infrastructure · Research and Applications
 </p>
 <p align="center">
-  <a href="https://tawflabs.com"><img src="https://img.shields.io/badge/tawf.foundation-000?style=flat" alt="Website"></a>
-  <a href="https://tawf.finance"><img src="https://img.shields.io/badge/tawf.foundation-000?style=flat" alt="Website"></a>
+  <a href="https://tawflabs.com"><img src="https://img.shields.io/badge/tawflabs.com-000?style=flat" alt="Website"></a>
+  <a href="https://tawf.finance"><img src="https://img.shields.io/badge/tawf.finance-000?style=flat" alt="Website"></a>
   <a href="https://tawf.foundation"><img src="https://img.shields.io/badge/tawf.foundation-000?style=flat" alt="Website"></a>
   <img src="https://img.shields.io/badge/EVM-000?style=flat&logo=ethereum" alt="EVM">
   <img src="https://img.shields.io/badge/Solidity-000?style=flat&logo=solidity" alt="Solidity">
